@@ -1,0 +1,138 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Reset dasar & background layar */
+body {
+  background-color: #f4f7f6;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* Memastikan kotak selalu di tengah layar */
+}
+
+/* Desain Card Utama */
+.container {
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 450px;
+}
+
+h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-top: 0;
+}
+
+/* Kotak Input & Tombol Tambah */
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.btn-tambah {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 0 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-tambah:hover {
+  background-color: #2980b9;
+}
+
+/* Gaya untuk List Manga */
+ul {
+  list-style-type: none; /* Menghilangkan titik (bullet) bawaan HTML */
+  padding: 0;
+}
+
+.manga-item {
+  display: flex;
+  justify-content: space-between; /* Judul di kiri, tombol di kanan */
+  align-items: center;
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+/* Desain Tombol Aksi */
+.action-buttons button {
+  border: none;
+  border-radius: 4px;
+  padding: 6px 12px;
+  cursor: pointer;
+  margin-left: 8px;
+  font-size: 12px;
+  color: white;
+}
+
+.btn-selesai { background-color: #2ecc71; }
+.btn-selesai:hover { background-color: #27ae60; }
+
+.btn-hapus { background-color: #e74c3c; }
+.btn-hapus:hover { background-color: #c0392b; }
+
+/* Bagian Bawah (Counter) */
+.counter-box {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 2px dashed #ddd;
+  text-align: center;
+  color: black;
+}
